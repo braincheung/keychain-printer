@@ -1,0 +1,11 @@
+# Web App Dependencies
+flask>=2.3.0
+
+# Desktop App Dependencies
+PyQt6>=6.5.0
+watchdog>=3.0.0
+pywin32>=306; sys_platform == 'win32'  # Windows printing support
+
+# Image Processing Dependencies
+Pillow>=10.0.0
+
