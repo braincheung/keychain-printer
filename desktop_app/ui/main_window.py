@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 from utils.order_loader import load_orders, Order
 from utils.printing_helper import print_image
 from image_processing.keychain import process_fullcut, process_strips
-from ui.settings_window import SettingsWindow
+from desktop_app.ui.settings_window import SettingsWindow
 
 
 class MainWindow(QMainWindow):
