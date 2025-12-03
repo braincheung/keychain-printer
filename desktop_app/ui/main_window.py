@@ -215,6 +215,12 @@ class MainWindow(QMainWindow):
         """
         Handle source filter change.
         """
+        # Prevent filter refresh from running before UI is fully initialized
+        if not hasattr(self, "order_table"):
+            return
+        if not hasattr(self, "filtered_orders"):
+            return
+        
         self._apply_filter()
         # Clear selection when filter changes
         self.order_table.clearSelection()
